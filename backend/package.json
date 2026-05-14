@@ -1,0 +1,25 @@
+{
+  "name": "restaurante-qr-backend",
+  "version": "1.0.0",
+  "description": "Backend prototipo restaurante QR con Express + Sequelize",
+  "main": "src/server.js",
+  "scripts": {
+    "dev": "nodemon src/server.js",
+    "start": "node src/server.js",
+    "seed": "node src/scripts/seedMenu.js",
+    "smoke:test": "node src/scripts/smokeTest.js"
+  },
+  "dependencies": {
+    "cors": "latest",
+    "dotenv": "latest",
+    "express": "latest",
+    "helmet": "latest",
+    "morgan": "latest",
+    "qrcode": "latest",
+    "sequelize": "latest",
+    "sqlite3": "latest"
+  },
+  "devDependencies": {
+    "nodemon": "latest"
+  }
+}
